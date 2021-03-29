@@ -1,1 +1,1 @@
-I will be doing a clone of Indiegogo. 
+Shimmer is a Flickr clone.
