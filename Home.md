@@ -1,1 +1,1 @@
-Welcome to the Auth-me-solo wiki!
+I will be doing a clone of Indiegogo. 
