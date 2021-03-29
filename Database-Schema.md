@@ -1,1 +1,1 @@
-.keep
+https://dbdiagram.io/d/6033c4e2fcdcb6230b20f28e
